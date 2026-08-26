@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "website-change-intelligence"
+version = "0.1.0"
+description = "Semantic change classifier for authorized public-page snapshots."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Carlos Perasso"}]
+license = {text = "MIT"}
+keywords = ["web-monitoring", "change-detection", "competitive-intelligence", "ai-agents", "python", "diff"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+website-change-intelligence = "website_change_intelligence.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
